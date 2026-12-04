@@ -74,6 +74,32 @@ Logging rules:
 
 ## 3. Incident log (newest first)
 
+### [2026-11-28] Started building before the user finished discussing
+- **Context:** Feriwala NPC in Bangla Tower; user was still describing the menu flow.
+- **Mistake:** The agent edited Studio (created template, config, server and client scripts) before the user had said "start".
+- **Symptom:** The user said the discussion was not finished and asked the agent to stop working until they finished.
+- **Fix:** Stop, report what was created, and wait for explicit go-ahead before any Studio change.
+- **Rule:** Always wait for the user to finish discussing and say "start" before creating or editing anything in Studio.
+- **Agent:** Claude
+
+### [2026-11-21] HUD text extended outside the panel art
+
+- **Context:** Kanamachi Poke lobby and round HUD.
+- **Mistake:** Text and icons were positioned against the full image rectangle while the panel PNG had transparent margins.
+- **Symptom:** The owner saw status text outside the visible panel, and the coin display looked wrong.
+- **Fix:** Inset the labels and icons using the visible panel area, constrain font sizes, and verify the result in desktop and phone simulation.
+- **Rule:** Always measure the visible alpha bounds of UI art when laying out text and check the resulting HUD on the smallest supported viewport.
+- **Agent:** Codex
+
+### [2026-11-21] Lobby required Play opt-in
+
+- **Context:** The owner asked for Kanamachi Poke players to press Play before joining a round.
+- **Mistake:** The live Studio round flow used automatic enrollment and showed AFK/BACK for opting out.
+- **Symptom:** Players could be included without pressing Play, and the owner found an AFK button in place of Play.
+- **Fix:** Restore server-side Play/Leave queueing and gate match entry and voting on the queue.
+- **Rule:** Always preserve the owner's approved opt-in flow unless they explicitly change it.
+- **Agent:** Codex
+
 ### [2026-11-19] Z-fighting, a small portal swirl and a dropped-in VIP zone
 - **Context:** Finished lobby for Kanamachi Poke.
 - **Mistake:** Floor layers were stacked 0.04 stud apart, an octagon step was four overlapping boxes at one height, ring segments overlapped at the corners, and portal layers were 0.1 apart. The portal swirl was a small disc in the middle of a big arch. The VIP zone was a square placed on a round plaza. Every decorative part had collision on.

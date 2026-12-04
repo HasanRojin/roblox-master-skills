@@ -37,3 +37,4 @@ matches their descriptions, so this skill does not load every skill's full text.
 - Do not load the full text of every skill. Load a skill only when the agreed plan needs it.
 - Do not change files or install anything in this skill. Installation belongs to `project-setup`, and only after a yes.
 - Keep the summary short. The user wants to start working, not read a report.
+- Before starting a similar NPC or shop task, read `references/npc-shop-build-log.md`. It lists what was built before, where each part lives, and the rules learned from it.
