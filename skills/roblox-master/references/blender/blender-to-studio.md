@@ -24,4 +24,4 @@ Read the matching record in `cases/` before similar work. Each lists sizes, sett
 | Seat or chair meshes, editable Blender and FBX files | `cases/seat-assets.md` |
 | Low-poly grocery props and hand-held food Tools | `cases/shop-food-assets.md` |
 
-Image prompts and `bpy` script rules: `D:Game Development Master Skillsi-promptsimage-and-3d-asset-prompts.md`.
+Image prompts and `bpy` script rules: `D:/Game Development Master Skills/ai-prompts/image-and-3d-asset-prompts.md`.
