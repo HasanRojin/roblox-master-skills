@@ -26,7 +26,7 @@ Rules:
 
 ## 1. What you need
 
-| Thing | Where (Bangla Tower, placeId 130424560600245) |
+| Thing | Where (Bangla Tower) |
 |---|---|
 | `PoseRigs` (rigs to KeyframeSequence) | `ServerStorage/TeaStallShopSystem/AnimationTools/PoseRigs` |
 | `PoseSolver` (pose math, smoothing, baking) | `ServerStorage/TeaStallShopSystem/AnimationTools/PoseSolver` |
