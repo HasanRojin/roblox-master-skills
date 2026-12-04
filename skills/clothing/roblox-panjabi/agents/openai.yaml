@@ -1,0 +1,6 @@
+interface:
+  display_name: "Roblox Panjabi Designer"
+  short_description: "Reference থেকে নির্ভুল Roblox পোশাকের PNG তৈরি"
+  default_prompt: "Use $roblox-panjabi to create upload-ready Roblox clothing from my attached reference. Follow the bundled UV geometry, correct garment alpha, matte cloth detail and one folded version per design."
+policy:
+  allow_implicit_invocation: true
