@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Sari Designer"
+  short_description: "Create fitted sari and blouse Roblox textures"
+  default_prompt: "Use $roblox-sari to make an upload-ready sari and blouse set from this reference image."

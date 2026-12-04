@@ -176,6 +176,10 @@ Constraints:
 - Optional: export to FBX in //exports with axis_forward="-Y", axis_up="Z".
 ```
 
+For realistic portable food props, use the [jhalmuri vendor case](../skills/roblox-master/references/blender/cases/jhalmuri-vendor.md) for photo textures, size and contact checks, and pivots for shared carry and serving states.
+
+For realistic Bengali food stalls and props that will become Tools, use the [pitha stall case](../skills/roblox-master/references/blender/cases/chitoi-pitha-stall.md). Check feature count, material seams, silhouette and contact in the actual mesh from the top, side and a close oblique view. When individual reuse is requested, keep each food a separate mesh with a self-contained FBX and color map.
+
 ### B.5 Asset QA checklist
 
 - [ ] Correct scale in Studio (compare against a 5-stud R15 character).

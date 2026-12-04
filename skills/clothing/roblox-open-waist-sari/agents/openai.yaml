@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Open-Waist Sari"
+  short_description: "Roblox Classic sari with a visible waist"
+  default_prompt: "Use $roblox-open-waist-sari to make this reference into a Roblox Classic sari with a small side-waist opening."

@@ -1,0 +1,188 @@
+{
+  "canvas": {
+    "width": 585,
+    "height": 559,
+    "format": "8-bit RGBA PNG",
+    "coordinates": "top-left, zero-based [x,y,width,height]"
+  },
+  "torso": {
+    "up": [
+      231,
+      8,
+      128,
+      64
+    ],
+    "right": [
+      165,
+      74,
+      64,
+      128
+    ],
+    "front": [
+      231,
+      74,
+      128,
+      128
+    ],
+    "left": [
+      361,
+      74,
+      64,
+      128
+    ],
+    "back": [
+      427,
+      74,
+      128,
+      128
+    ],
+    "down": [
+      231,
+      204,
+      128,
+      64
+    ]
+  },
+  "right_limb": {
+    "up": [
+      217,
+      289,
+      64,
+      64
+    ],
+    "left": [
+      19,
+      355,
+      64,
+      128
+    ],
+    "back": [
+      85,
+      355,
+      64,
+      128
+    ],
+    "right": [
+      151,
+      355,
+      64,
+      128
+    ],
+    "front": [
+      217,
+      355,
+      64,
+      128
+    ],
+    "down": [
+      217,
+      485,
+      64,
+      64
+    ]
+  },
+  "left_limb": {
+    "up": [
+      308,
+      289,
+      64,
+      64
+    ],
+    "front": [
+      308,
+      355,
+      64,
+      128
+    ],
+    "left": [
+      374,
+      355,
+      64,
+      128
+    ],
+    "back": [
+      440,
+      355,
+      64,
+      128
+    ],
+    "right": [
+      506,
+      355,
+      64,
+      128
+    ],
+    "down": [
+      308,
+      485,
+      64,
+      64
+    ]
+  },
+  "sleeves": {
+    "short": {
+      "side_height": 59,
+      "last_cloth_y": 413,
+      "first_clear_y_with_one_pixel_bleed": 415
+    },
+    "long": {
+      "side_height": 113,
+      "last_cloth_y": 467,
+      "first_clear_y_with_one_pixel_bleed": 469
+    }
+  },
+  "neck_allowance": [
+    260,
+    8,
+    71,
+    91
+  ],
+  "torso_side_joins": [
+    [
+      231,
+      228
+    ],
+    [
+      358,
+      361
+    ],
+    [
+      427,
+      424
+    ],
+    [
+      554,
+      165
+    ]
+  ],
+  "front_hip": {
+    "body_bottom_y": 201,
+    "leg_start_y": 355,
+    "front_left_half": {
+      "body_x": [
+        231,
+        294
+      ],
+      "right_leg_front_x": [
+        217,
+        280
+      ]
+    },
+    "front_right_half": {
+      "body_x": [
+        295,
+        358
+      ],
+      "left_leg_front_x": [
+        308,
+        371
+      ]
+    }
+  },
+  "notes": [
+    "Limb groups are arms in Shirt and legs in Pants.",
+    "Side faces have 2px gutters; use narrow colour bleed and keep native faces fixed.",
+    "Full sari Pants owns all torso faces; sleeves-only Shirt owns none.",
+    "Viewer-left hip maps to the right-leg front."
+  ]
+}
